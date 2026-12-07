@@ -1,0 +1,7 @@
+image: python:3.12-slim
+
+test:
+  stage: test
+  script:
+    - python -m unittest discover -s tests
+    - PYTHONPATH=src python -m screenval validate examples/synthetic_pb_fruit_products.csv --action-level 10

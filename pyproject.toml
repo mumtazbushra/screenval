@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "screenval"
+version = "0.1.0"
+description = "Compare a screening method with a reference method at a regulatory action level and derive decision cut-offs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Bushra Mumtaz" }]
+keywords = ["food safety", "method validation", "screening", "lead", "cadmium", "arsenic", "false-negative rate"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.scripts]
+screenval = "screenval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
