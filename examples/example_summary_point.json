@@ -1,0 +1,89 @@
+{
+  "title": "SYNTHETIC example, lead, action level 10 ppb",
+  "n_pairs": 300,
+  "action_level_ppb": 10.0,
+  "settings": {
+    "max_false_negative_rate": 0.05,
+    "max_false_positive_rate": 0.05,
+    "criterion": "point",
+    "confidence": 0.95
+  },
+  "cutoffs_ppb": {
+    "lower": 8.63,
+    "upper": 9.2
+  },
+  "at_lower_cutoff": {
+    "exceeding_samples": 68,
+    "caught": 65,
+    "missed": 3,
+    "sensitivity": 0.9558823529411765,
+    "false_negative_rate": 0.04411764705882353,
+    "fnr_exact_interval": [
+      0.009192195226205513,
+      0.12356262435787357
+    ],
+    "fnr_wilson_interval": [
+      0.015116619708207442,
+      0.12187195182377147
+    ],
+    "fnr_one_sided_upper_bound": 0.11009306876803748,
+    "specificity": 0.9310344827586207
+  },
+  "at_upper_cutoff": {
+    "non_exceeding_samples": 232,
+    "flagged": 11,
+    "false_positive_rate": 0.04741379310344827,
+    "fpr_exact_interval": [
+      0.023903237975900993,
+      0.08325121880625375
+    ],
+    "sensitivity": 0.9264705882352942
+  },
+  "classes": {
+    "below action level": {
+      "exceeds": 3,
+      "does_not_exceed": 216
+    },
+    "near action level": {
+      "exceeds": 2,
+      "does_not_exceed": 5
+    },
+    "likely exceedance": {
+      "exceeds": 63,
+      "does_not_exceed": 11
+    }
+  },
+  "agreement": {
+    "mean_bias_ppb": 0.14096666666666666,
+    "sd_difference_ppb": 1.6125270676908572,
+    "limits_of_agreement_ppb": [
+      -3.0195863860074135,
+      3.3015197193407464
+    ],
+    "mean_recovery_pct": 103.73417011049884,
+    "slope": 1.0178514896350652,
+    "intercept_ppb": 0.018126996189855582,
+    "pearson_r": 0.9751761677596985
+  },
+  "by_matrix": {
+    "fruit puree": {
+      "n": 100,
+      "exceeding": 16,
+      "false_negatives": 1
+    },
+    "pouch": {
+      "n": 100,
+      "exceeding": 25,
+      "false_negatives": 2
+    },
+    "apple juice": {
+      "n": 100,
+      "exceeding": 27,
+      "false_negatives": 0
+    }
+  },
+  "exceeding_samples_needed_for_zero_miss_demonstration": 59,
+  "warnings": [
+    "The upper confidence bound of the false-negative rate is above the target. The observed rate meets the target, but the data do not yet demonstrate it."
+  ]
+}
